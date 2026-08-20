@@ -1,0 +1,12 @@
+services:
+  app:
+    image: docker-demo
+    ports:
+      - "9090:9090"
+    environment:
+      SERVER_PORT: 9090
+    volumes:
+      - names-volume:/app
+
+volumes:           
+  names-volume:
