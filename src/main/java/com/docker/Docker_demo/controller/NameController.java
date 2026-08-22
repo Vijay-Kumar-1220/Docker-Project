@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @RestController
-@RequestMapping("/hello")
+@RequestMapping("/")
 public class NameController {
     @GetMapping
     public  String hello()
